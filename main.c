@@ -2,7 +2,7 @@
 int main() {
      char MuniName[50]; 
      char MayorName[30];
-     float populationNum; 
+     float population; 
      
      printf("Municipal Financial Management System\n");
      
@@ -15,11 +15,11 @@ int main() {
      scanf("%s", &MayorName);
      
 	 printf("Enter Population Number: ");
-     scanf("%f", &populationNum);
+     scanf("%f", &population);
      
      printf("\n\nMunicipality Name: %s\n", MuniName);
      printf("Major Name: %s\n", MayorName);
-     printf("Population Number: %f\n\n", populationNum);
+     printf("Population Number: %f\n\n", population);
      
      
      
