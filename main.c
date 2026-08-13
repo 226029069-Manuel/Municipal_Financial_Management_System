@@ -1,18 +1,18 @@
 #include <stdio.h>
 int main() {
      char MuniName[50]; 
-     char MayorName[30];
+     char MayorName[50];
      float population; 
      
-     printf("Municipal Financial Management System\n");
+     printf("Municipal Financial Management System ------------- Welcome to Windhoek Municipality\n\n"); 
      
      printf("Welcome to Windhoek Municipality\n\n");
      
      printf("Enter the Municipality Name: ");
-     scanf("%s", &MuniName);
+     scanf("%49s", &MuniName);
      
 	 printf("Enter the Major Name: ");
-     scanf("%s", &MayorName);
+     scanf("%49s", &MayorName);
      
 	 printf("Enter Population Number: ");
      scanf("%f", &population);
