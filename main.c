@@ -4,8 +4,8 @@ int main() {
      char MayorName[50];
      float population; 
      
-     printf("Municipal Financial Management System ------------- Welcome to Windhoek Municipality\n\n"); 
-     
+     printf("Municipal Financial Management System \n"); 
+    
      printf("Welcome to Windhoek Municipality\n\n");
      
      printf("Enter the Municipality Name: ");
@@ -19,7 +19,7 @@ int main() {
      
      printf("\n\nMunicipality Name: %s\n", MuniName);
      printf("Major Name: %s\n", MayorName);
-     printf("Population Number: %f\n\n", population);
+     printf("Population Number: %.2f\n\n", population);
      
      
      
